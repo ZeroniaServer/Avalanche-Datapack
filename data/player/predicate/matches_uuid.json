@@ -12,8 +12,7 @@
         "type": "minecraft:fixed",
         "name": "$tempuuid"
       },
-      "score": "UUIDscore",
-      "scale": 1
+      "score": "UUIDscore"
     },
     "max": {
       "type": "minecraft:score",
@@ -21,8 +20,7 @@
         "type": "minecraft:fixed",
         "name": "$tempuuid"
       },
-      "score": "UUIDscore",
-      "scale": 1
+      "score": "UUIDscore"
     }
   }
 }
