@@ -7,4 +7,4 @@ execute at @s anchored feet rotated 0 90 positioned ^ ^ ^ store result score $ra
 # If we are within a block of the floor, tp down there
 execute unless data storage iris:output {TargetType:"NONE"} run function iris:set_coordinates/main
 
-execute if entity @s[distance=..0.05] unless data storage iris:output {TargetType:"NONE"} run scoreboard players set $aboveground CmdData 0
+execute if entity @s[distance=..0.51] unless data storage iris:output {TargetType:"NONE"} run scoreboard players set $aboveground CmdData 0

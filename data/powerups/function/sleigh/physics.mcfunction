@@ -28,7 +28,6 @@ scoreboard players reset @s[scores={surfTimer=30..}] surfTimer
 tag @s[tag=!Surf] add NoAI
 execute if score #input math matches 1.. run tag @s remove NoAI
 execute on passengers on passengers if predicate wasd:backward on vehicle on vehicle run tag @s add NoAI
-# TODO PROBLEM LINE!!!
 execute if predicate powerups:sleigh_has_motion run tag @s remove NoAI
 execute on passengers on passengers if predicate wasd:jump on vehicle on vehicle run tag @s remove NoAI
 execute unless predicate game:on_ground run tag @s remove NoAI
