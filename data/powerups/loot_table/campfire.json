@@ -137,7 +137,8 @@
                             "hidden_components": [
                                 "minecraft:can_place_on",
                                 "minecraft:can_break"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },
@@ -294,7 +295,8 @@
                             "hidden_components": [
                                 "minecraft:can_place_on",
                                 "minecraft:can_break"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },

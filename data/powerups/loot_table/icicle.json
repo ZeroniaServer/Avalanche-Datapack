@@ -123,7 +123,8 @@
                             "hidden_components": [
                                 "can_break",
                                 "attribute_modifiers"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },

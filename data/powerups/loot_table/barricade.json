@@ -63,7 +63,8 @@
                                 "attribute_modifiers",
                                 "can_place_on",
                                 "can_break"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },

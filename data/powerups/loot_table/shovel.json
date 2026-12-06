@@ -70,7 +70,8 @@
                             "can_break",
                             "attribute_modifiers",
                             "unbreakable"
-                        ]
+                        ],
+                        "split_lines": false
                     }
                 }
             }

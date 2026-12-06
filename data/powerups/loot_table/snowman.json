@@ -77,7 +77,8 @@
                             "hidden_components": [
                                 "can_place_on",
                                 "can_break"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },
@@ -178,7 +179,8 @@
                             "hidden_components": [
                                 "can_place_on",
                                 "can_break"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },

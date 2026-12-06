@@ -81,7 +81,8 @@
                             "hidden_components": [
                                 "attribute_modifiers",
                                 "can_break"
-                            ]
+                            ],
+                            "split_lines": false
                         }
                     }
                 },

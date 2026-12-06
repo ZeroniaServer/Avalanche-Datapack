@@ -77,7 +77,8 @@
                     "tooltip_display": {
                         "hidden_components": [
                             "can_break"
-                        ]
+                        ],
+                        "split_lines": false
                     }
                 }
             }

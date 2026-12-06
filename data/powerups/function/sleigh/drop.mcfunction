@@ -83,7 +83,8 @@ $loot spawn ~ ~0.01 ~ loot {\
                                     "hidden_components": [\
                                         "can_break",\
                                         "can_place_on"\
-                                    ]\
+                                    ],\
+                                    "split_lines": false\
                                 },\
                                 "minecraft:max_damage": 4,\
                                 "minecraft:damage": $(val),\

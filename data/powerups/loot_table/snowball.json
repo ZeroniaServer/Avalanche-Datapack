@@ -62,7 +62,8 @@
                     "tooltip_display": {
                         "hidden_components": [
                             "can_break"
-                        ]
+                        ],
+                        "split_lines": false
                     },
                     "minecraft:use_remainder": {
                         "id": "minecraft:snowball",
@@ -121,7 +122,8 @@
                             "tooltip_display": {
                                 "hidden_components": [
                                     "can_break"
-                                ]
+                                ],
+                                "split_lines": false
                             }
                         }
                     }
