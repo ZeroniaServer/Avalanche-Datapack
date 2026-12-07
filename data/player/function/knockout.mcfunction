@@ -25,7 +25,7 @@ scoreboard players add @a[tag=Knockout] knocktime 1
 execute unless score $gamestate CmdData matches 4 run effect give @a[tag=Knockout,scores={knocktime=1}] slowness 1 100 true
 execute unless score $gamestate CmdData matches 4 run effect give @a[tag=Knockout,scores={knocktime=1}] darkness 1 100 true
 execute unless score $gamestate CmdData matches 4 run effect give @a[tag=Knockout,scores={knocktime=1}] blindness 1 100 true
-execute unless score $gamestate CmdData matches 4 run effect give @a[tag=Knockout,scores={knocktime=1}] freezing infinite 100 true
+execute unless score $gamestate CmdData matches 4 run effect give @a[tag=Knockout,scores={knocktime=1}] freezing 5 100 true
 
 effect clear @a[tag=Knockout,scores={knocktime=10}] slowness
 
