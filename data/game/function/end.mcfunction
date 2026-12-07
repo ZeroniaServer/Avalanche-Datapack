@@ -17,6 +17,7 @@ execute if score $End CmdData matches 1 run tag @a remove SnowMark
 execute if score $End CmdData matches 1 run effect clear @a blindness
 execute if score $End CmdData matches 1 run effect clear @a darkness
 execute if score $End CmdData matches 1 run effect clear @a slowness
+execute if score $End CmdData matches 1 run effect clear @a freezing
 
 #> Green wins
 execute if score $End CmdData matches 1 if score $Winner CmdData matches 1 as @a[team=Green] at @s run playsound wingame master @s ~ ~ ~ 1 1.2

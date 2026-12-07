@@ -1,6 +1,7 @@
 function inventory:clear
 effect clear @s blindness
 effect clear @s darkness
+effect clear @s freezing
 tag @s remove Blasted
 tag @s remove SnowMark
 tag @s remove Knockout
