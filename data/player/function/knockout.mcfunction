@@ -17,6 +17,7 @@ tag @a[tag=!Knockout,scores={playerHP=..0}] add Knockout
 execute as @a[tag=Knockout,scores={playerHP=1..}] run function inventory:load
 execute as @a[tag=Knockout,scores={playerHP=1..}] run attribute @s minecraft:block_interaction_range base set 4.5
 tag @a[tag=Knockout,scores={playerHP=1..}] remove Knockout
+item replace entity @a[tag=!Knockout,scores={knocktime=1..}] armor.head with air
 
 scoreboard players reset @a[tag=!Knockout,scores={knocktime=1..}] knocktime
 
@@ -35,6 +36,7 @@ execute as @a[tag=Knockout,scores={knocktime=1}] at @s unless blocks ~ -64 ~ ~ ~
 execute as @a[tag=Knockout,scores={knocktime=1}] at @s if predicate game:5050 run function powerups:giftbox/spawn
 execute as @a[tag=Knockout,scores={knocktime=1}] at @s run particle block{block_state:"minecraft:snow"} ~ ~1.5 ~ 0.15 0.15 0.15 0.15 30
 execute as @a[tag=Knockout,scores={knocktime=1}] at @s run particle minecraft:snowflake ~ ~1.5 ~ 0.1 0.1 0.1 0.1 7
+execute as @a[tag=Knockout,scores={knocktime=1}] at @s run item replace entity @s armor.head with snow_block[minecraft:equippable={slot:head},enchantment_glint_override=false,enchantments={binding_curse:1},tooltip_display={hidden_components:[enchantments]}]
 
 execute as @a[tag=Knockout,scores={knocktime=40}] run damage @s 1 freeze
 execute as @a[tag=Knockout,scores={knocktime=40}] at @s run scoreboard players remove @s playerHP 1
