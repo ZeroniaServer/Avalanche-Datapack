@@ -20,7 +20,7 @@ execute if predicate powerups:sleigh_has_friction run function powerups:sleigh/f
 ### smooth rotation ###
 data modify storage avalanche:sleigh pos set from entity @s Pos
 execute if predicate powerups:sleigh_has_motion on passengers at @s[type=minecart] run function powerups:sleigh/rotate
-execute if predicate powerups:sleigh_has_motion at @s[predicate=!game:in_air] run function powerups:sleigh/effects
+execute if predicate powerups:sleigh_has_motion if predicate game:on_ground run function powerups:sleigh/effects
 
 scoreboard players add @s[tag=Surf] surfTimer 1
 tag @s[scores={surfTimer=30..}] remove Surf
