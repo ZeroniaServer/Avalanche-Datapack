@@ -14,7 +14,7 @@ execute at @s if predicate powerups:sleigh_void run return run function powerups
 execute unless predicate game:in_air run data modify storage avalanche:sleigh friction.val set value 70
 execute if predicate game:on_ground run data modify storage avalanche:sleigh friction.val set value 70
 execute if predicate game:on_ice run data modify storage avalanche:sleigh friction.val set value 35
-execute unless predicate game:on_ground run data modify storage avalanche:sleigh friction.val set value 35
+execute unless predicate game:on_ground run data modify storage avalanche:sleigh friction.val set value 20
 execute if predicate powerups:sleigh_has_friction run function powerups:sleigh/friction
 
 ### smooth rotation ###
